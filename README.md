@@ -9,3 +9,6 @@ The result is 10816 because inside the computer, the `bar` looks like a single o
 3. Writing back to the memory
 
 Therefore, 2 threads may read the same value of `bar` at the same time, which means they read the same value. Afterwards, each of them will increment `bar`'s value by 1 independently and write it back to memory. As a result, `bar`'s value will only be increased by 1, since it was increased twice in 2 different threads simultaneously.
+## Task 4
+The `synchronized` modifier is a special modifier in Java that allows only a single thread to enter a function at any moment. Therefore, in contrast to the code from the previous task, where multiple threads were able to enter into the `baz` function, in this task, only one thread can enter the `baz` function, and because of that, all the threads enter the function one by one, which allows executing a correct incrementation. Thus, the printed result is 20000.
+## Task 5
